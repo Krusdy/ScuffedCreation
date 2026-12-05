@@ -79,21 +79,25 @@
 </td>
 <td width="50%" align="center">
 
-### [Spotify Playlist Fetcher](https://github.com/Krusdy/ScuffedCreation/releases/tag/Spotify-Playlist-Fetcher)
+### [Roblox Nexus Web](https://github.com/Krusdy/ScuffedCreation/releases/tag/Roblox-Nexus)
 
-[![Spotify Playlist Fetcher](Previews/Spotify%20Playlist%20Fetcher.png)](https://github.com/Krusdy/ScuffedCreation/releases/tag/Spotify-Playlist-Fetcher)
+[![Roblox Nexus Web](Previews/Roblox%20Nexus%20Web.png)](https://github.com/Krusdy/ScuffedCreation/releases/tag/Roblox-Nexus)
 
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
 
-### [Yorozu](https://github.com/Krusdy/ScuffedCreation/releases/tag/Yorozu)
+### [Spotify Playlist Fetcher](https://github.com/Krusdy/ScuffedCreation/releases/tag/Spotify-Playlist-Fetcher)
 
-[![Yorozu](Previews/Yorozu.png)](https://github.com/Krusdy/ScuffedCreation/releases/tag/Yorozu)
+[![Spotify Playlist Fetcher](Previews/Spotify%20Playlist%20Fetcher.png)](https://github.com/Krusdy/ScuffedCreation/releases/tag/Spotify-Playlist-Fetcher)
 
 </td>
 <td width="50%" align="center">
+
+### [Yorozu](https://github.com/Krusdy/ScuffedCreation/releases/tag/Yorozu)
+
+[![Yorozu](Previews/Yorozu.png)](https://github.com/Krusdy/ScuffedCreation/releases/tag/Yorozu)
 
 </td>
 </tr>
