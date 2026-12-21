@@ -104,16 +104,28 @@
 <tr>
 <td width="50%" align="center">
 
+### [Spotify Mini Player](https://github.com/Krusdy/ScuffedCreation/releases/tag/Spotify-Mini-Player)
+
+[![Spotify Mini Player](Previews/Spotify%20Mini%20Player.png)](https://github.com/Krusdy/ScuffedCreation/releases/tag/Spotify-Mini-Player)
+
+</td>
+<td width="50%" align="center">
+
 ### [Spotify Playlist Fetcher](https://github.com/Krusdy/ScuffedCreation/releases/tag/Spotify-Playlist-Fetcher)
 
 [![Spotify Playlist Fetcher](Previews/Spotify%20Playlist%20Fetcher.png)](https://github.com/Krusdy/ScuffedCreation/releases/tag/Spotify-Playlist-Fetcher)
 
 </td>
+</tr>
+<tr>
 <td width="50%" align="center">
 
 ### [Yorozu](https://github.com/Krusdy/ScuffedCreation/releases/tag/Yorozu)
 
 [![Yorozu](Previews/Yorozu.png)](https://github.com/Krusdy/ScuffedCreation/releases/tag/Yorozu)
+
+</td>
+<td width="50%" align="center">
 
 </td>
 </tr>
